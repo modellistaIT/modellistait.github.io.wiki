@@ -1,3 +1,5 @@
+Seguono alcune indicazioni per modificare il [portfolio](https://modellistait.github.io/jekyll-instagram-portfolio-theme/).
+
 ## COME CAMBIARE IL CELLULARE
 * cliccare su il file [_config.yml](https://github.com/modellistaIT/jekyll-instagram-portfolio-theme/edit/gh-pages/_config.yml)
 * cliccare su matita in alto a DX 
