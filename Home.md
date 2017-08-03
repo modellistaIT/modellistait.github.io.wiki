@@ -13,3 +13,7 @@ Seguono alcune indicazioni per modificare il [portfolio](https://modellistait.gi
 * cliccare su matita in alto a DX ora si può modificare testo
 * salvare come prima
 
+## COME AGGIUNGERE FOTO
+* andare sul sito di [instagram](http://www.instagram.com/)
+* cliccare su _**Accedi**_
+* loggarsi con modellistaIT
